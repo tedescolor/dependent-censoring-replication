@@ -1,0 +1,12 @@
+# OPTN data and every output of the application stay out of the repository
+data/
+results/app_*
+results/log_*
+results/sessionInfo_*
+*.rds
+*.DAT
+dcs_in*/
+dcs_out*/
+output/
+.Rhistory
+.RData
